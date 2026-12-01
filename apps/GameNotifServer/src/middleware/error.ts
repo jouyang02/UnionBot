@@ -10,5 +10,5 @@ export function errorHandler(
         const message = err instanceof Error ? err.message : "Unknown error";
         console.error('[Error]', message);
         if (res.headersSent) return;
-        res.status(500).json({error: 'Internal server error'});
+        res.status(500).json({error: 'Internal server error \n'});
     }

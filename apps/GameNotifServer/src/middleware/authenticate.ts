@@ -18,7 +18,7 @@ export function authenticateService(
 ): void {
     const headerPresented = req.headers['bot-service-token'];
     if (typeof headerPresented !== 'string' || headerPresented !== getServiceToken()) {
-        res.status(401).json({error: 'Invalid service credential'});
+        res.status(401).json({error: 'Invalid service credential \n'});
         return;
     }
     req.user = {subject: 'service:bot', role: 'service'};
