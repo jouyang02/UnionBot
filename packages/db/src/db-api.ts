@@ -5,4 +5,5 @@ export * from './schema/index.js';
 // Exporting drizzle database queries for CRUD.
 export { eventRepo } from './repos/eventRepo.js';
 export { eventDetailRepo } from './repos/eventDetailRepo.js';
+export * from './repos/eventReminderRepo.js';
 
